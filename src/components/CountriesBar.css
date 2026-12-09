@@ -1,0 +1,154 @@
+.countries-bar-section {
+  position: relative;
+  z-index: 5;
+  margin-top: -26px;
+  margin-bottom: 18px;
+}
+
+.countries-bar-card {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 8px 26px rgba(6, 55, 127, 0.14);
+  border: 1px solid #dde9f8;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.countries-bar-badge {
+  background: linear-gradient(135deg, #0754b5 0%, #05357b 100%);
+  color: var(--white);
+  padding: 16px 26px 16px 22px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+  clip-path: polygon(0 0, 92% 0, 100% 50%, 92% 100%, 0 100%);
+  padding-right: 34px;
+  transition: filter 0.2s;
+}
+
+.countries-bar-badge:hover {
+  filter: brightness(1.08);
+}
+
+.countries-bar-plane {
+  flex-shrink: 0;
+  transform: rotate(-18deg);
+}
+
+.countries-bar-badge-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.countries-bar-badge-text span {
+  font-size: 13.5px;
+  font-weight: 500;
+  opacity: 0.94;
+}
+
+.countries-bar-badge-text strong {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.countries-bar-list {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: center;
+  padding: 10px 8px;
+}
+
+.countries-bar-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 8px;
+  text-decoration: none;
+  color: var(--navy-text);
+  position: relative;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.countries-bar-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 18%;
+  height: 64%;
+  width: 1px;
+  background: #dce6f3;
+}
+
+.countries-bar-item:hover {
+  transform: translateY(-3px);
+  color: var(--red);
+}
+
+.country-flag-frame {
+  width: 48px;
+  height: 32px;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+  border: 1px solid #e4ebf5;
+}
+
+.country-flag-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.country-label {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  .countries-bar-section {
+    margin-top: 10px;
+  }
+  .countries-bar-card {
+    flex-direction: column;
+  }
+  .countries-bar-badge {
+    clip-path: none;
+    justify-content: center;
+    padding: 10px 16px;
+  }
+  .countries-bar-list {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 10px 6px;
+  }
+  .countries-bar-list::-webkit-scrollbar {
+    display: none;
+  }
+  .countries-bar-item {
+    min-width: 84px;
+    flex: 1 0 auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .countries-bar-badge {
+    display: none;
+  }
+  .country-flag-frame {
+    width: 42px;
+    height: 28px;
+  }
+  .country-label {
+    font-size: 11px;
+  }
+}

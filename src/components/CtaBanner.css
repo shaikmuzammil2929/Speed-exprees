@@ -1,0 +1,117 @@
+.cta-banner-section {
+  background: linear-gradient(90deg, #c61229 0%, #e11d38 55%, #c61229 100%);
+  color: var(--white);
+  padding: 20px 0;
+}
+
+.cta-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.cta-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cta-box-img {
+  width: 94px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
+}
+
+.cta-text h2 {
+  margin: 0 0 4px;
+  font-size: clamp(22px, 2.5vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.cta-text p {
+  margin: 0;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.cta-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.cta-whatsapp-btn {
+  padding: 12px 22px;
+  font-size: 15px;
+  border: 2px solid var(--white);
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.cta-divider {
+  width: 1px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.cta-call-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--white);
+  color: var(--red);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-call-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+@media (max-width: 920px) {
+  .cta-banner-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+  .cta-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .cta-divider {
+    display: none;
+  }
+  .cta-whatsapp-btn,
+  .cta-call-btn {
+    width: 100%;
+    padding: 11px 12px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .cta-left {
+    gap: 12px;
+  }
+  .cta-box-img {
+    width: 72px;
+  }
+  .cta-actions {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,25 @@
+import HeroSection from '../components/HeroSection';
+import CountriesBar from '../components/CountriesBar';
+import AboutSection from '../components/AboutSection';
+import CategorySection from '../components/CategorySection';
+import BenefitsSection from '../components/BenefitsSection';
+import CtaBanner from '../components/CtaBanner';
+import { useDocumentTitle } from '../hooks/useScrollReveal';
+
+export default function HomePage({ onOpenEnquiry }) {
+  useDocumentTitle(
+    'Small Express | International Courier Box & Cargo Service',
+    'Lowest cost & fast international courier box and cargo service from Hyderabad to USA, UK, Canada, Germany, New Zealand and Australia.'
+  );
+
+  return (
+    <main>
+      <HeroSection onOpenEnquiry={() => onOpenEnquiry()} />
+      <CountriesBar />
+      <AboutSection />
+      <CategorySection />
+      <BenefitsSection />
+      <CtaBanner />
+    </main>
+  );
+}

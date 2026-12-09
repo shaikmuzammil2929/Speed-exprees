@@ -1,0 +1,66 @@
+.floating-actions {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 850;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.float-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.float-btn:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.28);
+}
+
+.float-whatsapp {
+  background: var(--whatsapp);
+  animation: pulseRing 2.6s infinite;
+}
+
+.float-call {
+  background: var(--red);
+}
+
+.float-top {
+  background: var(--navy);
+}
+
+@keyframes pulseRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 165, 54, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(37, 165, 54, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 165, 54, 0);
+  }
+}
+
+@media (max-width: 600px) {
+  .floating-actions {
+    right: 12px;
+    bottom: 12px;
+    gap: 8px;
+  }
+  .float-btn {
+    width: 44px;
+    height: 44px;
+  }
+}
