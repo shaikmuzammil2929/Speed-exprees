@@ -107,13 +107,9 @@ export default function CategoryPage({ onOpenEnquiry }) {
             <h1>{category.name} International Courier</h1>
             <p>{category.intro}</p>
             <div className="detail-cta-group">
-              <button
-                type="button"
-                className="btn-red"
-                onClick={() => onOpenEnquiry?.({ category: category.name })}
-              >
+              <Link to="/contact" className="btn-red">
                 <PackageCheck size={17} /> Get Quote for {category.name}
-              </button>
+              </Link>
               <a
                 href={getWhatsAppUrl(waMsg)}
                 target="_blank"

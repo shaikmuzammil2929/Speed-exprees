@@ -54,13 +54,9 @@ export default function CountryPage({ onOpenEnquiry }) {
           </div>
 
           <div className="detail-cta-group">
-            <button
-              type="button"
-              className="btn-red"
-              onClick={() => onOpenEnquiry?.({ country: country.name })}
-            >
+            <Link to="/contact" className="btn-red">
               Get {country.name} Rate Quote
-            </button>
+            </Link>
             <a
               href={getWhatsAppUrl(waMsg)}
               target="_blank"

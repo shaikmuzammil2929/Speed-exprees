@@ -57,13 +57,9 @@ export default function AboutPage({ onOpenEnquiry }) {
             </ul>
 
             <div className="detail-cta-group">
-              <button
-                type="button"
-                className="btn-red"
-                onClick={() => onOpenEnquiry()}
-              >
+              <Link to="/contact" className="btn-red">
                 Request Free Pickup
-              </button>
+              </Link>
               <a
                 href={getWhatsAppUrl()}
                 target="_blank"

@@ -1,7 +1,8 @@
+import { Link } from 'react-router-dom';
 import { Truck, ShieldCheck, Zap, ArrowRight } from 'lucide-react';
 import './HeroSection.css';
 
-export default function HeroSection({ onOpenEnquiry }) {
+export default function HeroSection() {
   return (
     <section className="hero-section" aria-label="International Courier Box and Cargo Service">
       {/* Animated background layers (desktop & mobile) */}
@@ -41,10 +42,10 @@ export default function HeroSection({ onOpenEnquiry }) {
           </div>
 
           <div className="hero-cta-row">
-            <button type="button" className="btn-red hero-quote-btn" onClick={onOpenEnquiry}>
+            <Link to="/contact" className="btn-red hero-quote-btn">
               <span>Get Free Pickup &amp; Quote</span>
               <ArrowRight size={17} />
-            </button>
+            </Link>
           </div>
         </div>
       </div>

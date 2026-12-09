@@ -175,14 +175,10 @@ export default function Header({ onOpenEnquiry }) {
           </ul>
 
           <div className="nav-actions">
-            <button
-              type="button"
-              className="nav-quote-pill"
-              onClick={() => onOpenEnquiry?.()}
-            >
+            <Link to="/contact" className="nav-quote-pill" style={{ textDecoration: 'none' }}>
               <Sparkles size={16} />
               <span>Free Pickup &amp; Quote</span>
-            </button>
+            </Link>
           </div>
         </div>
       </nav>
@@ -265,16 +261,6 @@ export default function Header({ onOpenEnquiry }) {
           </NavLink>
 
           <div className="mobile-drawer-actions">
-            <button
-              type="button"
-              className="btn-red mobile-full-btn"
-              onClick={() => {
-                setMobileOpen(false);
-                onOpenEnquiry?.();
-              }}
-            >
-              Get Quick Courier Quote
-            </button>
             <a
               href={getWhatsAppUrl()}
               target="_blank"

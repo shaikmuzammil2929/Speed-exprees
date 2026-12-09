@@ -6,7 +6,7 @@ import BenefitsSection from '../components/BenefitsSection';
 import CtaBanner from '../components/CtaBanner';
 import { useDocumentTitle } from '../hooks/useScrollReveal';
 
-export default function HomePage({ onOpenEnquiry }) {
+export default function HomePage() {
   useDocumentTitle(
     'Small Express | International Courier Box & Cargo Service',
     'Lowest cost & fast international courier box and cargo service from Hyderabad to USA, UK, Canada, Germany, New Zealand and Australia.'
@@ -14,7 +14,7 @@ export default function HomePage({ onOpenEnquiry }) {
 
   return (
     <main>
-      <HeroSection onOpenEnquiry={() => onOpenEnquiry()} />
+      <HeroSection />
       <CountriesBar />
       <AboutSection />
       <CategorySection />
