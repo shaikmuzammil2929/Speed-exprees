@@ -80,7 +80,7 @@ export default function AboutPage({ onOpenEnquiry }) {
 
           <div className="info-card">
             <img
-              src="/assets/about/storefront.jpg"
+              src="/assets/about/storefront.png"
               alt="Small Express Courier Office"
               style={{
                 width: '100%',

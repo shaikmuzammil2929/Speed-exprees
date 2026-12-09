@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { MapPin, Phone, ChevronDown, Menu, X, MessageCircle } from 'lucide-react';
+import { MapPin, Phone, ChevronDown, Menu, X, MessageCircle, Sparkles } from 'lucide-react';
 import { SITE_CONFIG, getWhatsAppUrl } from '../data/siteConfig';
 import { CATEGORIES } from '../data/categories';
 import { COUNTRIES } from '../data/countries';
@@ -41,7 +41,7 @@ export default function Header({ onOpenEnquiry }) {
 
   return (
     <header className="site-header" ref={headerRef}>
-      {/* Top Info Bar */}
+      {/* Top Bar: Logo Left + Grand WhatsApp & Call Now Right (Desktop) */}
       <div className="header-top">
         <div className="container header-top-inner">
           <Link to="/" className="header-logo" aria-label="Small Express Home">
@@ -51,32 +51,31 @@ export default function Header({ onOpenEnquiry }) {
             />
           </Link>
 
-          <div className="header-divider desktop-only" aria-hidden="true" />
+          <div className="header-grand-actions desktop-only">
+            <a
+              href={getWhatsAppUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="grand-cta-btn grand-whatsapp-btn"
+            >
+              <span className="grand-cta-icon">
+                <MessageCircle size={24} strokeWidth={2.2} />
+              </span>
+              <span className="grand-cta-text">
+                <small>Instant Quote</small>
+                <strong>Chat on WhatsApp</strong>
+              </span>
+            </a>
 
-          <div className="header-address desktop-only">
-            <span className="header-icon-circle" aria-hidden="true">
-              <MapPin size={20} strokeWidth={2.3} />
-            </span>
-            <div className="header-address-text">
-              <span>{SITE_CONFIG.address.line1}</span>
-              <span>{SITE_CONFIG.address.line2}</span>
-              <span>{SITE_CONFIG.address.cityPin}</span>
-            </div>
-          </div>
-
-          <div className="header-divider desktop-only" aria-hidden="true" />
-
-          <div className="header-phones desktop-only">
-            <span className="header-icon-circle" aria-hidden="true">
-              <Phone size={19} strokeWidth={2.3} />
-            </span>
-            <div className="header-phone-list">
-              {SITE_CONFIG.phones.map((p) => (
-                <a key={p.tel} href={`tel:${p.tel}`} className="header-phone-link">
-                  {p.display}
-                </a>
-              ))}
-            </div>
+            <a href={`tel:${SITE_CONFIG.phones[0].tel}`} className="grand-cta-btn grand-call-btn">
+              <span className="grand-cta-icon">
+                <Phone size={22} strokeWidth={2.2} />
+              </span>
+              <span className="grand-cta-text">
+                <small>Call Now 24/7</small>
+                <strong>{SITE_CONFIG.phones[0].display}</strong>
+              </span>
+            </a>
           </div>
 
           <button
@@ -91,8 +90,8 @@ export default function Header({ onOpenEnquiry }) {
         </div>
       </div>
 
-      {/* Bottom Navigation Bar */}
-      <nav className="header-nav" aria-label="Main navigation">
+      {/* Desktop Bottom Navigation Bar */}
+      <nav className="header-nav desktop-only-nav" aria-label="Main navigation">
         <div className="container header-nav-inner">
           <ul className="nav-links">
             <li>
@@ -203,19 +202,14 @@ export default function Header({ onOpenEnquiry }) {
           </ul>
 
           <div className="nav-actions">
-            <a
-              href={getWhatsAppUrl()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-whatsapp nav-cta-btn"
+            <button
+              type="button"
+              className="nav-quote-pill"
+              onClick={() => onOpenEnquiry?.()}
             >
-              <MessageCircle size={17} />
-              <span>WhatsApp</span>
-            </a>
-            <a href={`tel:${SITE_CONFIG.phones[0].tel}`} className="btn-red nav-cta-btn">
-              <Phone size={16} />
-              <span>Call Now</span>
-            </a>
+              <Sparkles size={16} />
+              <span>Free Pickup &amp; Quote</span>
+            </button>
           </div>
         </div>
       </nav>

@@ -15,7 +15,7 @@ export default function AboutSection() {
       <div className="container about-grid">
         <div className={`about-image-wrap reveal-left ${isVisible ? 'is-visible' : ''}`}>
           <img
-            src="/assets/about/storefront.jpg"
+            src="/assets/about/storefront.png"
             alt="Small Express International Courier and Cargo Office"
             loading="lazy"
           />

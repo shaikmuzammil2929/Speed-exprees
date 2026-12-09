@@ -23,6 +23,16 @@
   object-fit: contain;
   flex-shrink: 0;
   filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
+  animation: boxFloat 3.4s ease-in-out infinite;
+}
+
+@keyframes boxFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-2deg);
+  }
 }
 
 .cta-text h2 {

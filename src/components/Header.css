@@ -3,19 +3,19 @@
   top: 0;
   z-index: 900;
   background: var(--white);
-  box-shadow: 0 3px 16px rgba(6, 55, 127, 0.1);
+  box-shadow: 0 3px 18px rgba(6, 55, 127, 0.12);
 }
 
 .header-top {
   background: var(--white);
-  padding: 8px 0;
+  padding: 10px 0;
 }
 
 .header-top-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 18px;
 }
 
 .header-logo {
@@ -25,74 +25,114 @@
 }
 
 .header-logo img {
-  height: 76px;
+  height: 82px;
   width: auto;
   object-fit: contain;
+  transition: transform 0.25s ease;
 }
 
-.header-divider {
-  width: 1px;
-  height: 52px;
-  background: #d8e2ef;
+.header-logo:hover img {
+  transform: scale(1.03);
 }
 
-.header-address {
+/* Grand Desktop Header CTAs */
+.header-grand-actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
 }
 
-.header-icon-circle {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: var(--red);
+.grand-cta-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 24px 11px 16px;
+  border-radius: 14px;
+  text-decoration: none;
   color: var(--white);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.grand-cta-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  transform: skewX(-20deg);
+  animation: grandShine 3.8s infinite;
+}
+
+@keyframes grandShine {
+  0%, 60% {
+    left: -120%;
+  }
+  100% {
+    left: 160%;
+  }
+}
+
+.grand-whatsapp-btn {
+  background: linear-gradient(135deg, #28b83d 0%, #198c2b 100%);
+  box-shadow: 0 8px 22px rgba(37, 165, 54, 0.34);
+  border: 2px solid #82ef93;
+}
+
+.grand-whatsapp-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(37, 165, 54, 0.45);
+}
+
+.grand-call-btn {
+  background: linear-gradient(135deg, #e81e3a 0%, #b50f26 100%);
+  box-shadow: 0 8px 22px rgba(215, 25, 50, 0.34);
+  border: 2px solid #ff8c9b;
+}
+
+.grand-call-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(215, 25, 50, 0.45);
+}
+
+.grand-cta-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.2);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 4px 10px rgba(215, 25, 50, 0.24);
 }
 
-.header-address-text {
+.grand-cta-text {
   display: flex;
   flex-direction: column;
-  font-size: 13.5px;
-  line-height: 1.35;
-  color: #1f2d47;
-  font-weight: 500;
+  line-height: 1.2;
 }
 
-.header-phones {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+.grand-cta-text small {
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.92;
 }
 
-.header-phone-list {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.header-phone-link {
-  font-size: 17px;
+.grand-cta-text strong {
+  font-size: 16.5px;
   font-weight: 800;
-  color: var(--navy-text);
-  text-decoration: none;
   letter-spacing: -0.01em;
-  transition: color 0.2s;
-}
-
-.header-phone-link:hover {
-  color: var(--red);
 }
 
 .mobile-menu-toggle {
   display: none;
-  background: none;
-  border: 2px solid #e4ecf7;
+  background: #f3f7fd;
+  border: 2px solid #d8e6f8;
   border-radius: 10px;
   padding: 6px 8px;
   color: var(--navy);
@@ -110,7 +150,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  min-height: 54px;
+  min-height: 52px;
 }
 
 .nav-links {
@@ -147,6 +187,27 @@
   background: var(--orange) !important;
   color: var(--white) !important;
   box-shadow: 0 3px 10px rgba(247, 148, 29, 0.35);
+}
+
+.nav-quote-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: linear-gradient(135deg, #f7941d 0%, #e67700 100%);
+  color: var(--white);
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(247, 148, 29, 0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.nav-quote-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(247, 148, 29, 0.5);
 }
 
 .nav-dropdown-wrap {
@@ -251,20 +312,6 @@
 .nav-dropdown-country-item:hover {
   background: var(--light-blue);
   color: var(--royal-blue);
-}
-
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-shrink: 0;
-}
-
-.nav-cta-btn {
-  padding: 8px 16px;
-  font-size: 14px;
-  border: 1.5px solid rgba(255, 255, 255, 0.75);
-  white-space: nowrap;
 }
 
 /* Mobile Drawer */
@@ -417,11 +464,12 @@
 }
 
 @media (max-width: 1024px) {
-  .header-address-text {
-    font-size: 12.5px;
+  .grand-cta-btn {
+    padding: 9px 16px 9px 12px;
+    gap: 10px;
   }
-  .header-phone-link {
-    font-size: 15px;
+  .grand-cta-text strong {
+    font-size: 14.5px;
   }
   .nav-link {
     padding: 7px 11px;
@@ -430,7 +478,8 @@
 }
 
 @media (max-width: 900px) {
-  .desktop-only {
+  .desktop-only,
+  .desktop-only-nav {
     display: none !important;
   }
   .mobile-menu-toggle {
@@ -443,51 +492,5 @@
   }
   .header-logo img {
     height: 54px;
-  }
-  .header-nav-inner {
-    min-height: 46px;
-    padding-top: 4px;
-    padding-bottom: 4px;
-    gap: 8px;
-  }
-  .nav-links {
-    overflow-x: auto;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-    gap: 4px;
-  }
-  .nav-links::-webkit-scrollbar {
-    display: none;
-  }
-  .nav-link {
-    padding: 6px 10px;
-    font-size: 13px;
-  }
-  .nav-dropdown-menu {
-    display: none;
-  }
-  .nav-cta-btn {
-    padding: 6px 10px;
-    font-size: 12.5px;
-  }
-}
-
-@media (max-width: 560px) {
-  .nav-links {
-    display: none;
-  }
-  .header-nav-inner {
-    justify-content: space-between;
-  }
-  .nav-actions {
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-  }
-  .nav-cta-btn {
-    width: 100%;
-    padding: 8px 10px;
-    font-size: 13px;
   }
 }

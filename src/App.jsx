@@ -34,6 +34,16 @@ export default function App() {
     country: '',
   });
 
+  useEffect(() => {
+    const alreadyShown = sessionStorage.getItem('smallExpressWelcomePopup');
+    if (alreadyShown) return;
+    const timer = setTimeout(() => {
+      sessionStorage.setItem('smallExpressWelcomePopup', '1');
+      setEnquiryState((prev) => ({ ...prev, isOpen: true }));
+    }, 3500);
+    return () => clearTimeout(timer);
+  }, []);
+
   function openEnquiry(opts = {}) {
     setEnquiryState({
       isOpen: true,
