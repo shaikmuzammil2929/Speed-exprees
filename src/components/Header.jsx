@@ -51,33 +51,6 @@ export default function Header({ onOpenEnquiry }) {
             />
           </Link>
 
-          <div className="header-grand-actions desktop-only">
-            <a
-              href={getWhatsAppUrl()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="grand-cta-btn grand-whatsapp-btn"
-            >
-              <span className="grand-cta-icon">
-                <MessageCircle size={24} strokeWidth={2.2} />
-              </span>
-              <span className="grand-cta-text">
-                <small>Instant Quote</small>
-                <strong>Chat on WhatsApp</strong>
-              </span>
-            </a>
-
-            <a href={`tel:${SITE_CONFIG.phones[0].tel}`} className="grand-cta-btn grand-call-btn">
-              <span className="grand-cta-icon">
-                <Phone size={22} strokeWidth={2.2} />
-              </span>
-              <span className="grand-cta-text">
-                <small>Call Now 24/7</small>
-                <strong>{SITE_CONFIG.phones[0].display}</strong>
-              </span>
-            </a>
-          </div>
-
           <button
             type="button"
             className="mobile-menu-toggle"
