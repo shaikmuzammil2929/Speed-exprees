@@ -57,6 +57,14 @@ export default function ContactPage() {
                 <p>{SITE_CONFIG.address.line1}</p>
                 <p>{SITE_CONFIG.address.line2}</p>
                 <p>{SITE_CONFIG.address.cityPin}</p>
+                <a
+                  href={SITE_CONFIG.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: 'var(--red)', fontWeight: 700, marginTop: '6px' }}
+                >
+                  Open in Google Maps →
+                </a>
               </div>
             </div>
 

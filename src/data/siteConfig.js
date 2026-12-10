@@ -17,9 +17,11 @@ export const SITE_CONFIG = {
   socialLinks: {
     facebook: 'https://www.facebook.com/',
     youtube: 'https://www.youtube.com/',
-    instagram: 'https://www.instagram.com/',
+    instagram: 'https://www.instagram.com/smallexpress2326?utm_source=qr&cnvx=MTdyMXZvYzM4ZGYzMw==',
     linkedin: 'https://www.linkedin.com/',
   },
+  mapUrl:
+    'https://www.google.com/maps/search/?api=1&query=Small+Express+H+No+1-11-157+Shamlal+Building+Begumpet+Hyderabad+500016',
 };
 
 export function getWhatsAppUrl(customMessage) {

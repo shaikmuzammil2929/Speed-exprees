@@ -2,6 +2,7 @@ import HeroSection from '../components/HeroSection';
 import CountriesBar from '../components/CountriesBar';
 import AboutSection from '../components/AboutSection';
 import CategorySection from '../components/CategorySection';
+import GallerySection from '../components/GallerySection';
 import BenefitsSection from '../components/BenefitsSection';
 import CtaBanner from '../components/CtaBanner';
 import { useDocumentTitle } from '../hooks/useScrollReveal';
@@ -18,6 +19,7 @@ export default function HomePage() {
       <CountriesBar />
       <AboutSection />
       <CategorySection />
+      <GallerySection />
       <BenefitsSection />
       <CtaBanner />
     </main>
