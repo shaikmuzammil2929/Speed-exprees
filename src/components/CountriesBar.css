@@ -115,7 +115,7 @@
 
 @media (max-width: 960px) {
   .countries-bar-section {
-    margin-top: 10px;
+    margin-top: 12px;
   }
   .countries-bar-card {
     flex-direction: column;
@@ -126,17 +126,28 @@
     padding: 10px 16px;
   }
   .countries-bar-list {
-    display: flex;
-    overflow-x: auto;
-    scrollbar-width: none;
-    padding: 10px 6px;
-  }
-  .countries-bar-list::-webkit-scrollbar {
-    display: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 4px;
+    padding: 12px 8px;
   }
   .countries-bar-item {
-    min-width: 84px;
-    flex: 1 0 auto;
+    min-width: 0;
+    padding: 8px 4px;
+  }
+  .countries-bar-item:not(:last-child)::after {
+    display: none;
+  }
+  .countries-bar-item:nth-child(3n + 1)::after,
+  .countries-bar-item:nth-child(3n + 2)::after {
+    content: '';
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 18%;
+    height: 64%;
+    width: 1px;
+    background: #dce6f3;
   }
 }
 

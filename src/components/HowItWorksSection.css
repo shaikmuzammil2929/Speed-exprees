@@ -1,0 +1,276 @@
+.hiw-section {
+  overflow: hidden;
+}
+
+.hiw-process-wrap {
+  padding: 52px 0 56px;
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9ff 100%);
+  text-align: center;
+}
+
+.hiw-header {
+  max-width: 680px;
+  margin: 0 auto 38px;
+}
+
+.hiw-pill {
+  display: inline-block;
+  background: #fff1e2;
+  color: #e66a00;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 18px;
+  border-radius: 999px;
+  border: 1px solid #ffd8b3;
+  margin-bottom: 10px;
+}
+
+.hiw-accent-bar {
+  width: 56px;
+  height: 3px;
+  margin: 0 auto 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--orange), var(--royal-blue));
+}
+
+.hiw-header h2 {
+  margin: 0 0 10px;
+  font-size: clamp(26px, 3.2vw, 38px);
+  font-weight: 800;
+  color: var(--navy-text);
+  line-height: 1.15;
+}
+
+.hiw-header h2 span {
+  color: var(--orange);
+}
+
+.hiw-header p {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--text-body);
+  line-height: 1.6;
+}
+
+.hiw-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  position: relative;
+}
+
+.hiw-step-card {
+  background: var(--white);
+  border: 2px solid #dfecfb;
+  border-radius: 24px;
+  padding: 28px 22px 26px;
+  box-shadow: 0 10px 28px rgba(6, 55, 127, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(22px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, opacity 0.5s ease;
+}
+
+.hiw-step-card.card-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hiw-step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(6, 55, 127, 0.16);
+  border-color: #ffd09c;
+}
+
+.hiw-step-num {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff7b00 0%, #f7941d 100%);
+  color: var(--white);
+  font-size: 24px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 22px rgba(247, 148, 29, 0.42);
+}
+
+.hiw-step-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #edf5ff;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.hiw-step-card h3 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--navy-text);
+}
+
+.hiw-step-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-body);
+}
+
+/* Track Your Shipment Banner */
+.hiw-track-wrap {
+  background: linear-gradient(135deg, #ff6d00 0%, #f77f00 50%, #e85d04 100%);
+  color: var(--white);
+  padding: 46px 0 50px;
+  text-align: center;
+}
+
+.hiw-track-inner {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.hiw-track-inner h2 {
+  margin: 0 0 8px;
+  font-size: clamp(26px, 3.2vw, 36px);
+  font-weight: 800;
+}
+
+.hiw-track-sub {
+  margin: 0 0 24px;
+  font-size: 15.5px;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.hiw-track-box {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 16px 38px rgba(124, 45, 0, 0.24);
+}
+
+.hiw-track-input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: none;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--navy-text);
+  background: var(--white);
+  outline: none;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.hiw-track-btn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 20px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #06377f 0%, #0a4aa8 100%);
+  color: var(--white);
+  font-size: 15.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(6, 55, 127, 0.35);
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.hiw-track-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+.hiw-track-error {
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--red);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.hiw-track-result {
+  margin-top: 14px;
+  background: var(--white);
+  color: var(--navy-text);
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+}
+
+.hiw-track-result p {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+
+.hiw-track-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hiw-result-btn {
+  padding: 9px 16px;
+  font-size: 13.5px;
+  border-radius: 9px;
+}
+
+.hiw-track-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px 20px;
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hiw-track-badges span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+@media (max-width: 860px) {
+  .hiw-process-wrap {
+    padding: 38px 0 42px;
+  }
+  .hiw-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .hiw-track-wrap {
+    padding: 36px 0 40px;
+  }
+  .hiw-track-box {
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hiw-step-card {
+    opacity: 1;
+    transform: none;
+  }
+}
