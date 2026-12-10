@@ -86,6 +86,23 @@ export default function CarrierLogo({ carrier }) {
           </text>
         </svg>
       );
+    case 'cargo':
+      return (
+        <svg viewBox="0 0 64 26" className="carrier-logo-svg" aria-hidden="true">
+          <rect width="64" height="26" rx="5" fill="#06377F" />
+          <text
+            x="32"
+            y="17.5"
+            textAnchor="middle"
+            fill="#FFFFFF"
+            fontSize="11.5"
+            fontWeight="800"
+            fontFamily="Arial, sans-serif"
+          >
+            CARGO
+          </text>
+        </svg>
+      );
     default:
       return null;
   }

@@ -1,0 +1,129 @@
+.carrier-services-section {
+  padding: 36px 0 42px;
+  background: linear-gradient(180deg, #f8fbff 0%, #edf7ff 100%);
+  text-align: center;
+}
+
+.carrier-services-header {
+  max-width: 720px;
+  margin: 0 auto 26px;
+}
+
+.carrier-services-header h2 {
+  margin: 0 0 8px;
+  font-size: clamp(22px, 2.8vw, 32px);
+  font-weight: 800;
+  color: var(--navy-text);
+  line-height: 1.2;
+}
+
+.carrier-services-header p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text-body);
+}
+
+.carrier-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.carrier-service-card {
+  background: var(--white);
+  border: 2px solid #d6eaff;
+  border-radius: 20px;
+  padding: 20px 14px 16px;
+  text-decoration: none;
+  color: var(--navy-text);
+  box-shadow: 0 6px 16px rgba(20, 80, 150, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, opacity 0.45s ease;
+}
+
+.carrier-service-card.card-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.carrier-service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 26px rgba(20, 80, 150, 0.18);
+  border-color: #93c5fd;
+}
+
+.carrier-service-logo-box {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 0;
+}
+
+.carrier-service-logo-box .carrier-logo-svg {
+  width: 112px;
+  height: 46px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(6, 55, 127, 0.16);
+}
+
+.carrier-service-card h3 {
+  margin: 4px 0 0;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--navy-text);
+}
+
+.carrier-service-card span {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-body);
+}
+
+@media (max-width: 768px) {
+  .carrier-services-section {
+    padding: 28px 0 32px;
+  }
+
+  .carrier-services-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .carrier-service-card {
+    border-radius: 14px;
+    padding: 12px 6px;
+    gap: 5px;
+  }
+
+  .carrier-service-logo-box .carrier-logo-svg {
+    width: 76px;
+    height: 32px;
+    border-radius: 6px;
+  }
+
+  .carrier-service-card h3 {
+    font-size: 12.5px;
+    line-height: 1.2;
+  }
+
+  .carrier-service-card span {
+    font-size: 10.5px;
+    line-height: 1.2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carrier-service-card {
+    opacity: 1;
+    transform: none;
+  }
+}
