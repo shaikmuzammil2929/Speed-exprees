@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Facebook, Youtube, Instagram, Linkedin } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
+import CarrierLogo from './CarrierLogo';
 import './Footer.css';
 
 export default function Footer() {
@@ -34,12 +35,37 @@ export default function Footer() {
 
         <div className="footer-col">
           <h4>Our Services</h4>
-          <ul>
-            <li><Link to="/services">DHL Service</Link></li>
-            <li><Link to="/services">FedEx Service</Link></li>
-            <li><Link to="/services">UPS Service</Link></li>
-            <li><Link to="/services">DPD Service</Link></li>
-            <li><Link to="/services">Aramex Service</Link></li>
+          <ul className="footer-services-list">
+            <li>
+              <Link to="/services" className="footer-service-link">
+                <CarrierLogo carrier="dhl" />
+                <span>DHL Service</span>
+              </Link>
+            </li>
+            <li>
+              <Link to="/services" className="footer-service-link">
+                <CarrierLogo carrier="fedex" />
+                <span>FedEx Service</span>
+              </Link>
+            </li>
+            <li>
+              <Link to="/services" className="footer-service-link">
+                <CarrierLogo carrier="ups" />
+                <span>UPS Service</span>
+              </Link>
+            </li>
+            <li>
+              <Link to="/services" className="footer-service-link">
+                <CarrierLogo carrier="dpd" />
+                <span>DPD Service</span>
+              </Link>
+            </li>
+            <li>
+              <Link to="/services" className="footer-service-link">
+                <CarrierLogo carrier="aramex" />
+                <span>Aramex Service</span>
+              </Link>
+            </li>
           </ul>
         </div>
 
