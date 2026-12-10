@@ -65,11 +65,16 @@ export default function ContactPage() {
                 <Phone size={22} />
               </span>
               <div>
-                <h3>Phone Numbers</h3>
+                <h3>Contact Numbers</h3>
                 {SITE_CONFIG.phones.map((p) => (
-                  <a key={p.tel} href={`tel:${p.tel}`} style={{ fontWeight: 700, fontSize: '16px' }}>
-                    {p.display}
-                  </a>
+                  <div key={p.tel} style={{ marginBottom: '6px' }}>
+                    <span style={{ fontSize: '12.5px', color: 'var(--text-body)', fontWeight: 600 }}>
+                      {p.label}:
+                    </span>
+                    <a href={`tel:${p.tel}`} style={{ fontWeight: 700, fontSize: '16px' }}>
+                      {p.display}
+                    </a>
+                  </div>
                 ))}
               </div>
             </div>

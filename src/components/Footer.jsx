@@ -35,12 +35,11 @@ export default function Footer() {
         <div className="footer-col">
           <h4>Our Services</h4>
           <ul>
-            <li><Link to="/category/pickles">Pickles</Link></li>
-            <li><Link to="/category/sweets">Sweets</Link></li>
-            <li><Link to="/category/powders">Powders</Link></li>
-            <li><Link to="/category/snacks">Snacks</Link></li>
-            <li><Link to="/category/books">Books &amp; Documents</Link></li>
-            <li><Link to="/services">More Categories →</Link></li>
+            <li><Link to="/services">DHL Service</Link></li>
+            <li><Link to="/services">FedEx Service</Link></li>
+            <li><Link to="/services">UPS Service</Link></li>
+            <li><Link to="/services">DPD Service</Link></li>
+            <li><Link to="/services">Aramex Service</Link></li>
           </ul>
         </div>
 

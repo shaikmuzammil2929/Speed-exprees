@@ -8,10 +8,10 @@ export const SITE_CONFIG = {
     full: 'H. No. 1-11-157, Shamlal Building, Near Marvel School, Begumpet, Hyderabad-500016.',
   },
   phones: [
-    { display: '+91 9703692326', tel: '+919703692326' },
-    { display: '+91 9912000883', tel: '+919912000883' },
+    { label: 'Contact Number', display: '+91 9912000883', tel: '+919912000883' },
+    { label: 'Alternative Number', display: '+91 9703692326', tel: '+919703692326' },
   ],
-  whatsappNumber: '919703692326',
+  whatsappNumber: '919912000883',
   defaultWhatsappMessage:
     'Hello Small Express, I would like to enquire about your international courier service. Please share the available destinations, pricing and pickup details.',
   socialLinks: {
