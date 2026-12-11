@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://smallexpress.in/sitemap.xml
+Sitemap: https://www.smallexpress.co.in/sitemap.xml
